@@ -1,11 +1,11 @@
 # 快速开始 （Quick Start） 
 ## 如需代理请在github的http前面追加https://gh-proxy.org/https://raw.git...
 ```
-wget https://raw.githubusercontent.com/AuditAIH/audit-tool-skills/main/PaddleOCR/start_llama_ppocrvl1.6.sh -O start_llama_ppocrvl1.6.sh
-bash start_llama_ppocrvl1.6.sh
+wget https://raw.githubusercontent.com/AuditAIH/audit-tool-skills/main/PaddleOCR/start_llama_ppocrvl1.8.sh -O start_llama_ppocrvl1.8.sh
+bash start_llama_ppocrvl1.8.sh
 ```
 ```
-# PaddleOCR-VL-1.6 一键自动化部署脚本 start_llama_ppocrvl1.6.sh
+# PaddleOCR-VL-1.6 一键自动化部署脚本 start_llama_ppocrvl1.8.sh
 ## 一、脚本自动完成安装/部署清单
 ### 1. 环境检测类
 1. 自动检测 NVIDIA GPU、读取 CUDA 版本，自动匹配 cu118 / cu126 / cu129 / cu130 源
